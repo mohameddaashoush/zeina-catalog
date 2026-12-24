@@ -16,25 +16,31 @@
     crystal: '<g stroke="' + G + '" stroke-width="2.2" fill="rgba(217,178,76,.10)" stroke-linejoin="round"><path d="M32 8l16 12-6 34H22l-6-34z"/><path d="M32 8l-8 14 8 32 8-32z" fill="none"/><path d="M12 22h40" fill="none"/><path d="M24 22l8-14 8 14" fill="none"/></g>',
     fabric: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M8 18c8-6 16-6 24 0s16 6 24 0"/><path d="M8 32c8-6 16-6 24 0s16 6 24 0"/><path d="M8 46c8-6 16-6 24 0s16 6 24 0" stroke-opacity=".5"/></g>',
     roll: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linecap="round"><rect x="10" y="22" width="40" height="24" rx="12"/><ellipse cx="18" cy="34" rx="5" ry="12"/><ellipse cx="18" cy="34" rx="1.6" ry="4" fill="' + GL + '" stroke="none"/><path d="M50 34h6"/></g>',
+    lantern: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M32 5v7"/><path d="M23 12h18"/><path d="M19 19h26l4 22-9 11H24l-9-11z" fill="rgba(199,154,43,.12)"/><path d="M25 21v30M39 21v30" stroke-opacity=".38"/><path d="M22 41h20"/><path d="M26 52h12"/><path d="M28 58h8"/></g>',
+    box: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linejoin="round"><rect x="12" y="27" width="40" height="25" rx="4" fill="rgba(199,154,43,.10)"/><rect x="10" y="17" width="44" height="11" rx="3"/><path d="M32 17v35"/><path d="M32 17c-7-11-19-6-12 0M32 17c7-11 19-6 12 0"/></g>',
+    branch: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M32 56V12"/><path d="M32 25c-8 0-14-4-16-10 8-2 14 2 16 10z" fill="rgba(199,154,43,.12)"/><path d="M32 37c8 0 14-4 16-10-8-2-14 2-16 10z" fill="rgba(199,154,43,.12)"/><path d="M32 49c-8 0-14-4-16-10 8-2 14 2 16 10z" fill="rgba(199,154,43,.12)"/></g>',
     star: '<g stroke="' + G + '" stroke-width="2.2" fill="rgba(217,178,76,.10)" stroke-linejoin="round"><path d="M32 8l7 17 18 1.6-13.6 12 4.4 18-15.8-9.4L16.2 56.6l4.4-18L7 26.6 25 25z"/></g>'
   };
   var WA_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5 0-.2 0-.3-.1-.5-.1-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3 1 2.8.8 3.3.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3 0-.1-.1-.2-.2-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.6 12 3.6s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>';
 
   var WA_MINI = '<svg class="wam" viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5 0-.2 0-.3-.1-.5-.1-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3 1 2.8.8 3.3.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3 0-.1-.1-.2-.2-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.6 12 3.6s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>';
   var CART_ICON = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.4 12.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8z"/><path d="M8.5 7V5.6a3.5 3.5 0 0 1 7 0V7"/><path d="M12 12v5M9.5 14.5h5"/></svg>';
-  function catIcon(cat) {
-    var c = String(cat || '');
+  function catIcon(cat, name) {
+    var c = String(name || '') + ' ' + String(cat || '');
+    if (/فانوس|تلفزيون زيت|تليفزيون/.test(c)) return ICONS.lantern;
     if (/ستائر|ستار/.test(c)) return ICONS.curtain;
     if (/هلال/.test(c)) return ICONS.crescent;
     if (/ميدال/.test(c)) return ICONS.medal;
     if (/ليد|LED|led/.test(c)) return ICONS.led;
-    if (/كريستال/.test(c)) return ICONS.crystal;
-    if (/قماش|مشمع/.test(c)) return ICONS.fabric;
+    if (/سريا|كريستال/.test(c)) return ICONS.crystal;
+    if (/فروع|فرع/.test(c)) return ICONS.branch;
+    if (/بوكس|هدايا/.test(c)) return ICONS.box;
+    if (/قماش|مشمع|كوشن|سجاد/.test(c)) return ICONS.fabric;
     if (/نجم/.test(c)) return ICONS.star;
     return ICONS.star;
   }
   function thumb(item, cls) {
-    var ph = '<svg viewBox="0 0 64 64">' + catIcon(item.cat) + '</svg>';
+    var ph = '<svg viewBox="0 0 64 64">' + catIcon(item.cat, item.name) + '</svg>';
     if (item.photos && item.photos.length) {
       return '<div class="' + cls + '"><img src="' + esc(item.photos[0]) + '" alt="' + esc(item.name) + '" loading="lazy" onerror="this.parentNode.innerHTML=this.dataset.ph" data-ph="' + esc(ph) + '"></div>';
     }
@@ -48,6 +54,19 @@
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
+  }
+  /* أسماء فيها موديل لاتيني أو أرقام مركبة: نعزلها LTR عشان اتجاه الصفحة ما يقلبهاش */
+  var LRI = '\u2066', PDI = '\u2069';
+  function codeToken(w) { return /[A-Za-z]|[0-9][-\/]/.test(w); }
+  function nameHtml(name) {
+    return String(name == null ? '' : name).split(' ').map(function (w) {
+      return codeToken(w) ? '<bdi dir="ltr">' + esc(w) + '</bdi>' : esc(w);
+    }).join(' ');
+  }
+  function nameText(name) {
+    return String(name == null ? '' : name).split(' ').map(function (w) {
+      return codeToken(w) ? LRI + w + PDI : w;
+    }).join(' ');
   }
   function fmt(n) {
     var x = Number(n) || 0;
@@ -164,14 +183,14 @@
         '<a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
         (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') +
         (av ? '' : '<div class="off"><span>غير متاح</span></div>') +
-        '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + esc(i.name) + '</a>' +
+        '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + nameHtml(i.name) + '</a>' +
         '<div class="crow"><span class="price">' + money(i.price) + '</span><span class="unit">/ قطعة</span></div>' +
         '<button class="add" data-add="' + esc(i.id) + '"' + (av ? '' : ' disabled') + '>+ أضف للسلة</button>' +
         '</article>';
     }).join('');
     $('#app').innerHTML =
       '<div class="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#A08A66" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>' +
-      '<input id="q" type="search" inputmode="search" placeholder="ابحث عن صنف… ستارة، ليد، كريستال" value="' + esc(state.filter.q) + '">' +
+      '<input id="q" type="search" inputmode="search" placeholder="ابحث عن صنف… فانوس، ستارة، ليد" value="' + esc(state.filter.q) + '">' +
       (state.filter.q ? '<button id="qclear" aria-label="مسح"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#A08A66" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' : '') +
       '</div>' +
       '<div class="chips">' + chips + '</div>' +
@@ -201,7 +220,7 @@
     var idx = Math.min(state.photo, Math.max(photos.length - 1, 0));
     var heroInner = photos.length
       ? '<img src="' + esc(photos[idx]) + '" alt="' + esc(it.name) + '">'
-      : '<svg viewBox="0 0 64 64">' + catIcon(it.cat) + '</svg>';
+      : '<svg viewBox="0 0 64 64">' + catIcon(it.cat, it.name) + '</svg>';
     var thumbs = photos.length > 1 ? '<div class="thumbs">' + photos.map(function (p, i) {
       return '<button class="th' + (i === idx ? ' on' : '') + '" data-photo="' + i + '"><img src="' + esc(p) + '" alt="" loading="lazy"></button>';
     }).join('') + '</div>' : '';
@@ -211,7 +230,7 @@
       var a = isAvailable(i);
       return '<article class="card"><a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
         (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') + (a ? '' : '<div class="off"><span>غير متاح</span></div>') +
-        '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + esc(i.name) + '</a>' +
+        '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + nameHtml(i.name) + '</a>' +
         '<div class="crow"><span class="price">' + money(i.price) + '</span></div></article>';
     }).join('') + '</div>' : '';
 
@@ -228,7 +247,7 @@
         '<button class="gnav r" data-goto="' + ((idx + 1) % photos.length) + '" aria-label="التالي"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="' + GL + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>' +
         '<button class="gnav l" data-goto="' + ((idx - 1 + photos.length) % photos.length) + '" aria-label="السابق"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="' + GL + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>' : '') +
       '</div>' + thumbs +
-      '<h2 class="ptitle">' + esc(it.name) + '</h2>' +
+      '<h2 class="ptitle">' + nameHtml(it.name) + '</h2>' +
       '<div class="prow"><span class="big">' + money(it.price) + '</span>' +
       (av ? '<span class="stock"><b></b>متاح</span>' : '<span class="stock out"><b></b>غير متاح</span>') + '</div>' +
       '<div class="meta">' + (it.cat ? '<span>' + esc(it.cat) + '</span>' : '') + (it.meta || []).map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' +
@@ -262,7 +281,7 @@
       var it = l.item, av = isAvailable(it);
       return '<div class="citem">' +
         '<a href="#/p/' + encodeURIComponent(it.id) + '">' + thumb(it, 'cth') + '</a>' +
-        '<div class="cinfo"><b>' + esc(it.name) + '</b><span><em>' + fmt(it.price) + ' ج.م</em> للقطعة · الإجمالي ' + fmt(it.price * l.qty) + ' ج.م</span>' + (av ? '' : ' <span style="color:#F0A8A8">· غير متاح</span>') + '</div>' +
+        '<div class="cinfo"><b>' + nameHtml(it.name) + '</b><span><em>' + fmt(it.price) + ' ج.م</em> للقطعة · الإجمالي ' + fmt(it.price * l.qty) + ' ج.م</span>' + (av ? '' : ' <span style="color:#F0A8A8">· غير متاح</span>') + '</div>' +
         '<div class="qty"><button class="qb" data-dec="' + esc(it.id) + '" aria-label="أقل">−</button><span class="qn">' + l.qty + '</span><button class="qb" data-inc="' + esc(it.id) + '" aria-label="أكتر">+</button></div>' +
         '</div>';
     }).join('');
@@ -292,7 +311,7 @@
       var t = 'الطلب من كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '\n';
       t += '------------------------\n';
       lines2.forEach(function (l, i) {
-        t += (i + 1) + ') ' + l.item.name + '\n';
+        t += (i + 1) + ') ' + nameText(l.item.name) + '\n';
         t += '    ' + l.qty + ' × ' + fmt(l.item.price) + ' = ' + fmt(l.item.price * l.qty) + ' ج.م\n';
       });
       t += '------------------------\n';
