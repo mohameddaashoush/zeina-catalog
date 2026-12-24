@@ -21,6 +21,17 @@
   ],
   "items": [
     {
+      "id": "imy26bjv4mdr",
+      "name": "فرع زينة قماش خيامية 5 متر",
+      "price": 15,
+      "cat": "فروع زينة",
+      "desc": "",
+      "photos": [
+        "photos/pmy26kv3dwk3fs.jpg"
+      ],
+      "inStock": true
+    },
+    {
       "id": "it0001",
       "name": "تلفزيون زيت 310-1B",
       "price": 1300,
@@ -83,12 +94,12 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy25wzqhz0vzg.jpg",
-        "photos/pmy25wzqhrxj82.jpg",
-        "photos/pmy25wzqhx50du.jpg",
-        "photos/pmy25wzqhy6qp2.jpg",
-        "photos/pmy25wzqh1atm6.jpg",
-        "photos/pmy25wzqhr16g4.jpg"
+        "photos/pmy26kv3d5lhc4.jpg",
+        "photos/pmy26kv3dpjmd3.jpg",
+        "photos/pmy26kv3dg6ype.jpg",
+        "photos/pmy26kv3dhhdzg.jpg",
+        "photos/pmy26kv3do0v52.jpg",
+        "photos/pmy26kv3djmduc.jpg"
       ],
       "inStock": false
     },
@@ -198,7 +209,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy25wzqhh2coj.jpg"
+        "photos/pmy26kv3dnzlhb.jpg"
       ],
       "inStock": false
     },
@@ -209,7 +220,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy25wzqhrneae.jpg"
+        "photos/pmy26kv3d9hby0.jpg"
       ],
       "inStock": false
     },
@@ -363,7 +374,11 @@
       "price": 200,
       "cat": "ستائر",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy26kv3d5xq8g.jpg",
+        "photos/pmy26kv3d0c0ml.jpg",
+        "photos/pmy26kv3d4maxu.jpg"
+      ],
       "inStock": false
     },
     {
@@ -610,5 +625,5 @@
       "inStock": false
     }
   ],
-  "updated": "2026-12-24T22:57:59.272Z"
+  "updated": "2026-12-24T23:16:33.000Z"
 }
