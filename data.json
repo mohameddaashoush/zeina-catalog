@@ -40,21 +40,32 @@
     },
     {
       "id": "it0003",
-      "name": "تليفزيون زيت وسط 308-4",
-      "price": 900,
+      "name": "تليفزيون زيت وسط  308-4",
+      "price": 999,
       "cat": "فانوس زيت",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "تلفزيون الزيت الترند: يأتي بتصميم عصري وأنيق يناسب ديكور المنزل ويضفي أجواءً رمضانية مميزة.",
+      "photos": [
+        "photos/pmy1ul611q9kne.jpg",
+        "photos/pmy1ul612ie4zp.jpg",
+        "photos/pmy1ul612lpw2z.jpg",
+        "photos/pmy1ul6129muxu.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0004",
-      "name": "تليفون زيت 308-3",
-      "price": 1050,
+      "name": "تليفون زيت",
+      "price": 1500,
       "cat": "فانوس زيت",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "فانوس رمضان زيت بتصميم تليفون كلاسيكي مضيء، جليتر متطاير وإضاءة داخلية مع أغنيتين لرمضان، يعمل بـ USB والبطارية، زينة وديكور رمضان - ارتفاع 29 سم، لون برونزي معتق",
+      "photos": [
+        "photos/pmy1ul613qczrh.jpg",
+        "photos/pmy1ul613arave.jpg",
+        "photos/pmy1ul6144n2va.jpg",
+        "photos/pmy1ul6147fl16.jpg",
+        "photos/pmy1ul616dlh03.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0005",
@@ -468,7 +479,7 @@
       "cat": "فانوس ستاليس",
       "desc": "فانوس ستاليس متعدد الاوان طول 60 سم",
       "photos": [
-        "photos/pmy1tivacgfrf4.jpg"
+        "photos/pmy1ul616y4gjk.jpg"
       ],
       "inStock": true
     },
@@ -578,15 +589,15 @@
       "cat": "ليد كوكيتل",
       "desc": "",
       "photos": [
-        "photos/pmy1tivacyw0zl.jpg",
-        "photos/pmy1tivacpouxj.jpg",
-        "photos/pmy1tivac1aoct.jpg",
-        "photos/pmy1tivac23m9y.jpg",
-        "photos/pmy1tivacyci49.jpg",
-        "photos/pmy1tivackqg4n.jpg"
+        "photos/pmy1ul617jz7cb.jpg",
+        "photos/pmy1ul6173abdx.jpg",
+        "photos/pmy1ul61790fh6.jpg",
+        "photos/pmy1ul6177nup7.jpg",
+        "photos/pmy1ul617svg6r.jpg",
+        "photos/pmy1ul6176n3ka.jpg"
       ],
-      "inStock": false
+      "inStock": true
     }
   ],
-  "updated": "2026-12-24T17:11:04.931Z"
+  "updated": "2026-12-24T17:40:51.780Z"
 }
