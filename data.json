@@ -50,7 +50,7 @@
         "photos/pmy1ul612lpw2z.jpg",
         "photos/pmy1ul6129muxu.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0004",
@@ -65,7 +65,7 @@
         "photos/pmy1ul6147fl16.jpg",
         "photos/pmy1ul616dlh03.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0005",
@@ -190,7 +190,9 @@
       "price": 45,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy25ow55glo4p.jpg"
+      ],
       "inStock": false
     },
     {
@@ -199,7 +201,9 @@
       "price": 35,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy25ow56t4ify.jpg"
+      ],
       "inStock": false
     },
     {
@@ -481,7 +485,7 @@
       "photos": [
         "photos/pmy1ul616y4gjk.jpg"
       ],
-      "inStock": true
+      "inStock": false
     },
     {
       "id": "it0051",
@@ -596,8 +600,8 @@
         "photos/pmy1ul617svg6r.jpg",
         "photos/pmy1ul6176n3ka.jpg"
       ],
-      "inStock": true
+      "inStock": false
     }
   ],
-  "updated": "2026-12-24T17:40:51.780Z"
+  "updated": "2026-12-24T22:51:41.369Z"
 }
