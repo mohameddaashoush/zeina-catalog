@@ -20,6 +20,7 @@
   };
   var WA_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5 0-.2 0-.3-.1-.5-.1-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3 1 2.8.8 3.3.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3 0-.1-.1-.2-.2-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.6 12 3.6s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>';
 
+  var WA_MINI = '<svg class="wam" viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.3-.5 0-.2 0-.3-.1-.5-.1-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3 1 2.8.8 3.3.7.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3 0-.1-.1-.2-.2-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.6 12 3.6s8.4 3.8 8.4 8.4-3.8 8.2-8.4 8.2z"/></svg>';
   var CART_ICON = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.4 12.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8z"/><path d="M8.5 7V5.6a3.5 3.5 0 0 1 7 0V7"/><path d="M12 12v5M9.5 14.5h5"/></svg>';
   function catIcon(cat) {
     var c = String(cat || '');
@@ -68,7 +69,8 @@
   }
   function digits(num) { return String(num || '').replace(/\D/g, ''); }
   function waLink(num, text) {
-    return 'https://wa.me/' + digits(num) + '?text=' + encodeURIComponent(text || '');
+    var base = 'https://wa.me/' + digits(num);
+    return text ? base + '?text=' + encodeURIComponent(text) : base;
   }
 
   /* ---------- الحالة ---------- */
@@ -122,15 +124,25 @@
     var n = cartCount();
     b.textContent = n; if (n) b.removeAttribute('hidden'); else b.setAttribute('hidden', '');
   }
+  var LOGO_SVG = 'assets/logo.svg', LOGO_PNG = 'assets/logo.png';
+  function logoImg(cls) {
+    return '<img class="' + cls + '" src="' + LOGO_SVG + '" alt="' + esc((state.data && state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '" onerror="this.onerror=null;this.src=\'' + LOGO_PNG + '\'">';
+  }
   function paintTop() {
     var d = state.data || { store: { name: 'الأقصى لتجارة الزينة', tagline: '' } };
     var s = d.store || {};
+    var num = waNum();
+    var shown = s.phoneDisplay || '010075777745';
+    var numLink = num ? '<a class="hnum" href="' + waLink(num) + '" target="_blank" rel="noopener" aria-label="واتساب ' + esc(shown) + '">' + WA_MINI + esc(shown) + '</a>' : '';
     $('#topbar').innerHTML =
-      '<a class="logo" href="#/" aria-label="الرئيسية"><svg viewBox="0 0 64 64">' + ICONS.crescent + '</svg></a>' +
+      '<div class="lcol"><a class="logo" href="#/" aria-label="الرئيسية">' + logoImg('logoimg') + '</a>' + numLink + '</div>' +
       '<div class="brand"><h1>' + esc(s.name || 'الأقصى لتجارة الزينة') + '</h1><span>' + esc(s.tagline || 'زينة رمضان · جملة وقطاعي') + '</span></div>' +
       '<a class="hicon" href="#/cart" aria-label="السلة"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="' + G + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.4 12.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8z"/><path d="M8.5 7V5.6a3.5 3.5 0 0 1 7 0V7"/></svg><i class="badge" id="cartbadge" hidden>0</i></a>';
     paintBadge();
-    $('#foot').innerHTML = esc(s.name || 'الأقصى لتجارة الزينة') + (s.phoneNote ? ' · ' + esc(s.phoneNote) : '') + '';
+    $('#foot').innerHTML =
+      '<div class="fcol">' + logoImg('flogo') +
+      (num ? '<a class="fnum" href="' + waLink(num) + '" target="_blank" rel="noopener">' + WA_MINI + esc(shown) + '</a>' : '') +
+      '<span class="fnote">' + esc(s.name || 'الأقصى لتجارة الزينة') + (s.phoneNote ? ' · ' + esc(s.phoneNote) : '') + '</span></div>';
   }
 
   /* ---------- الصفحة الرئيسية ---------- */
