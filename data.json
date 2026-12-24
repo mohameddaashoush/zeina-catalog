@@ -27,7 +27,7 @@
       "cat": "فروع زينة",
       "desc": "",
       "photos": [
-        "photos/pmy26v04010qiz.jpg"
+        "photos/pmy270i8n2e3qw.jpg"
       ],
       "inStock": true
     },
@@ -61,7 +61,7 @@
         "photos/pmy1ul612lpw2z.jpg",
         "photos/pmy1ul6129muxu.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0004",
@@ -76,7 +76,7 @@
         "photos/pmy1ul6147fl16.jpg",
         "photos/pmy1ul616dlh03.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0005",
@@ -94,14 +94,14 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy26v040365rt.jpg",
-        "photos/pmy26v040hb7tl.jpg",
-        "photos/pmy26v040nsu0p.jpg",
-        "photos/pmy26v0406221q.jpg",
-        "photos/pmy26v040qzc83.jpg",
-        "photos/pmy26v040o0f3j.jpg"
+        "photos/pmy270i8nt7m9l.jpg",
+        "photos/pmy270i8nphaa7.jpg",
+        "photos/pmy270i8nxof1b.jpg",
+        "photos/pmy270i8n6dy4i.jpg",
+        "photos/pmy270i8npq3ke.jpg",
+        "photos/pmy270i8nh16ut.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0007",
@@ -146,10 +146,10 @@
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
-        "photos/pmy26v040a3pgq.jpg",
-        "photos/pmy26v040oe8zu.jpg"
+        "photos/pmy270i8n94sct.jpg",
+        "photos/pmy270i8naptuh.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0012",
@@ -212,9 +212,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy26v040yfgj5.jpg"
+        "photos/pmy270i8n7lpbr.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0019",
@@ -223,9 +223,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy26v040s53i3.jpg"
+        "photos/pmy270i8noa24a.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0020",
@@ -378,11 +378,11 @@
       "cat": "ستائر",
       "desc": "",
       "photos": [
-        "photos/pmy26v040iilmj.jpg",
-        "photos/pmy26v040ls0v9.jpg",
-        "photos/pmy26v040vnub0.jpg"
+        "photos/pmy270i8owz93f.jpg",
+        "photos/pmy270i8o00kpk.jpg",
+        "photos/pmy270i8o4qsbg.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0037",
@@ -510,7 +510,7 @@
       "photos": [
         "photos/pmy1ul616y4gjk.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0051",
@@ -625,8 +625,8 @@
         "photos/pmy1ul617svg6r.jpg",
         "photos/pmy1ul6176n3ka.jpg"
       ],
-      "inStock": false
+      "inStock": true
     }
   ],
-  "updated": "2026-12-24T23:24:26.063Z"
+  "updated": "2026-12-24T23:28:42.839Z"
 }
