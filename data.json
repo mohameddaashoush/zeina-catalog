@@ -79,10 +79,17 @@
     {
       "id": "it0006",
       "name": "فانوس زيت 310-8",
-      "price": 1400,
+      "price": 1450,
       "cat": "فانوس زيت",
-      "desc": "",
-      "photos": [],
+      "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
+      "photos": [
+        "photos/pmy25wzqhz0vzg.jpg",
+        "photos/pmy25wzqhrxj82.jpg",
+        "photos/pmy25wzqhx50du.jpg",
+        "photos/pmy25wzqhy6qp2.jpg",
+        "photos/pmy25wzqh1atm6.jpg",
+        "photos/pmy25wzqhr16g4.jpg"
+      ],
       "inStock": false
     },
     {
@@ -191,7 +198,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy25ow55glo4p.jpg"
+        "photos/pmy25wzqhh2coj.jpg"
       ],
       "inStock": false
     },
@@ -202,7 +209,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy25ow56t4ify.jpg"
+        "photos/pmy25wzqhrneae.jpg"
       ],
       "inStock": false
     },
@@ -603,5 +610,5 @@
       "inStock": false
     }
   ],
-  "updated": "2026-12-24T22:51:41.369Z"
+  "updated": "2026-12-24T22:57:59.272Z"
 }
