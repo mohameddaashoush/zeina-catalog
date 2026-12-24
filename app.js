@@ -3,7 +3,11 @@
   'use strict';
 
   /* ---------- أيقونات خطية (بديل الصور) ---------- */
-  var G = '#D9B24C', GL = '#F2DE9B';
+  var G = '#B78A22', GL = '#8C6A16';
+  var SHIP = 'التوصيل حاليًا داخل المنصورة وطلخا فقط';
+  var PIN_ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>';
+  function shipText() { var st = (state.data && state.data.store) || {}; return st.delivery || SHIP; }
+  function waNum() { var st = (state.data && state.data.store) || {}; return digits(st.whatsapp || ''); }
   var ICONS = {
     curtain: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 17h44v25c-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0z" fill="rgba(217,178,76,.12)"/><path d="M6 17h52"/><circle cx="6" cy="17" r="2.4" fill="' + GL + '" stroke="none"/><circle cx="58" cy="17" r="2.4" fill="' + GL + '" stroke="none"/><path d="M21 19v22" stroke-opacity=".45"/><path d="M32 19v22" stroke-opacity=".45"/><path d="M43 19v22" stroke-opacity=".45"/></g>',
     crescent: '<g stroke="' + G + '" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M38 12a22 22 0 1 0 0 40 26 26 0 1 1 0-40z" fill="rgba(217,178,76,.10)"/><path d="M48 22l2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6-4.4-4.2 6-.8z" fill="' + GL + '" stroke="none"/></g>',
@@ -63,11 +67,6 @@
     clearTimeout(t._t); t._t = setTimeout(function () { t.classList.remove('show'); }, 2200);
   }
   function digits(num) { return String(num || '').replace(/\D/g, ''); }
-  function prettyPhone(num) {
-    var d = digits(num);
-    if (d.indexOf('20') === 0) d = '0' + d.slice(2);
-    return d;
-  }
   function waLink(num, text) {
     return 'https://wa.me/' + digits(num) + '?text=' + encodeURIComponent(text || '');
   }
@@ -77,7 +76,6 @@
     data: null,
     cart: store('aqsa.cart') || {},          // {itemId: qty}
     notes: store('aqsa.notes') || '',
-    payPhone: store('aqsa.phone') || '',
     filter: { q: '', cat: 'الكل' },
     photo: 0
   };
@@ -153,18 +151,19 @@
       return '<article class="card">' +
         '<a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
         (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') +
-        (av ? '' : '<div class="off">غير متاح</div>') +
+        (av ? '' : '<div class="off"><span>غير متاح</span></div>') +
         '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + esc(i.name) + '</a>' +
         '<div class="crow"><span class="price">' + money(i.price) + '</span><span class="unit">/ قطعة</span></div>' +
         '<button class="add" data-add="' + esc(i.id) + '"' + (av ? '' : ' disabled') + '>+ أضف للسلة</button>' +
         '</article>';
     }).join('');
     $('#app').innerHTML =
-      '<div class="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#93A6C2" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>' +
+      '<div class="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#A08A66" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>' +
       '<input id="q" type="search" inputmode="search" placeholder="ابحث عن صنف… ستارة، ليد، كريستال" value="' + esc(state.filter.q) + '">' +
-      (state.filter.q ? '<button id="qclear" aria-label="مسح"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#93A6C2" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' : '') +
+      (state.filter.q ? '<button id="qclear" aria-label="مسح"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#A08A66" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' : '') +
       '</div>' +
       '<div class="chips">' + chips + '</div>' +
+      '<div class="ship">' + PIN_ICON + '<span>' + esc(shipText()) + '</span></div>' +
       '<div class="sec"><h2>' + (q || cat !== 'الكل' ? 'نتيجة البحث' : 'الأصناف') + '</h2><span>' + shown.length + ' صنف · الأسعار بالجنيه</span></div>' +
       (shown.length ? '<div class="grid">' + cards + '</div>'
         : '<div class="empty"><b>مفيش صنف بالاسم ده</b>جرّب كلمة تانية أو اختار قسم مختلف</div>');
@@ -199,16 +198,14 @@
     var sim = similar.length ? '<div class="sec" style="margin-top:18px"><h2>أصناف مشابهة</h2><a href="#/" style="font-size:12px;color:var(--gold)">شوف الكل</a></div><div class="grid">' + similar.map(function (i) {
       var a = isAvailable(i);
       return '<article class="card"><a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
-        (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') + (a ? '' : '<div class="off">غير متاح</div>') +
+        (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') + (a ? '' : '<div class="off"><span>غير متاح</span></div>') +
         '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + esc(i.name) + '</a>' +
         '<div class="crow"><span class="price">' + money(i.price) + '</span></div></article>';
     }).join('') + '</div>' : '';
 
-    var phones = (state.data.store && state.data.store.phones) || [];
-    var phoneBtns = phones.map(function (p, i) {
-      var msg = 'أنا عايز أطلب: ' + it.name + ' (' + fmt(it.price) + ' ج.م)\nمن كتالوج ' + (state.data.store.name || '');
-      return '<a class="cta ' + (i === 0 ? 'g' : 'o') + '" target="_blank" rel="noopener" href="' + waLink(p.number, msg) + '">' + WA_ICON + '<span style="display:flex;flex-direction:column;line-height:1.3"><b>' + (av ? 'اطلب على واتساب' : 'اسأل عن التوفر') + '</b><i style="font-size:11.5px;font-style:normal;opacity:.9">' + esc(p.label || '') + (p.name ? ' · ' + esc(p.name) : '') + ' · ' + prettyPhone(p.number) + '</i></span></a>';
-    }).join('');
+    var pmsg = (av ? 'أنا عايز أطلب: ' : 'أنا عايز أعرف توفر: ') + it.name + ' (' + fmt(it.price) + ' ج.م)\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '\n' + shipText();
+    var pnum = waNum();
+    var phoneBtns = pnum ? '<a class="cta g" target="_blank" rel="noopener" href="' + waLink(pnum, pmsg) + '">' + WA_ICON + ' أرسل على واتساب</a>' : '';
 
     $('#app').innerHTML =
       '<div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>تفاصيل الصنف</h2></div>' +
@@ -244,12 +241,11 @@
   function renderCart() {
     var lines = cartLines();
     if (!lines.length) {
-      $('#app').innerHTML = '<div class="empty"><svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#93A6C2" stroke-width="1.4"><path d="M4 7h16l-1.4 12.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8z"/><path d="M8.5 7V5.6a3.5 3.5 0 0 1 7 0V7"/></svg><b>السلة فاضية</b>اختار الأصناف اللي تعجبك وارجع هنا<button class="btn gold" style="margin-top:16px" onclick="location.hash=\'#/\'">شوف الأصناف</button></div>';
+      $('#app').innerHTML = '<div class="empty"><svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#A08A66" stroke-width="1.4"><path d="M4 7h16l-1.4 12.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8z"/><path d="M8.5 7V5.6a3.5 3.5 0 0 1 7 0V7"/></svg><b>السلة فاضية</b>اختار الأصناف اللي تعجبك وارجع هنا<button class="btn gold" style="margin-top:16px" onclick="location.hash=\'#/\'">شوف الأصناف</button></div>';
       return;
     }
     var total = cartTotal(), count = cartCount();
-    var phones = (state.data.store && state.data.store.phones) || [];
-    var chosen = state.payPhone || (phones[0] && phones[0].number) || '';
+
     var rows = lines.map(function (l) {
       var it = l.item, av = isAvailable(it);
       return '<div class="citem">' +
@@ -258,29 +254,23 @@
         '<div class="qty"><button class="qb" data-dec="' + esc(it.id) + '" aria-label="أقل">−</button><span class="qn">' + l.qty + '</span><button class="qb" data-inc="' + esc(it.id) + '" aria-label="أكتر">+</button></div>' +
         '</div>';
     }).join('');
-    var segs = phones.map(function (p) {
-      var on = digits(p.number) === digits(chosen);
-      return '<button class="sg' + (on ? ' on' : '') + '" data-phone="' + esc(p.number) + '"><b>' + esc(p.label || '') + (p.name ? ' · ' + esc(p.name) : '') + '</b><span>' + prettyPhone(p.number) + '</span></button>';
-    }).join('');
 
     $('#app').innerHTML =
       '<div class="nav"><a class="back" href="#/" aria-label="رجوع"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="' + G + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a><h2>سلة الطلب</h2>' +
       '<button id="clear" style="margin-inline-start:auto;color:var(--muted);font-size:12px">مسح السلة</button></div>' +
       rows +
-      '<textarea class="notes" id="notes" placeholder="ملاحظات على الطلب (اختياري) · مثال: التوصيل للمنصورة">' + esc(state.notes) + '</textarea>' +
+      '<textarea class="notes" id="notes" placeholder="ملاحظات على الطلب (اختياري) · مثال: العنوان بالتفصيل">' + esc(state.notes) + '</textarea>' +
       '<div class="csum">' +
       '<div class="srow"><span>عدد القطع</span><span>' + count + ' قطعة</span></div>' +
       '<div class="srow"><span>المجموع الفرعي</span><span>' + fmt(total) + ' ج.م</span></div>' +
-      '<div class="srow"><span>التوصيل</span><span>يتحدد على واتساب</span></div>' +
       '<div class="srow tot"><span>الإجمالي</span><b>' + fmt(total) + ' ج.م</b></div>' +
       '</div>' +
-      (phones.length > 1 ? '<div class="seg"><p>ابعت الطلب على:</p><div class="segs">' + segs + '</div></div>' : '') +
-      '<div class="btns" style="margin-top:12px"><button class="cta g" id="send">' + WA_ICON + ' أرسل الطلب على واتساب</button></div>' +
+      '<div class="ship" style="margin:14px 0 0">' + PIN_ICON + '<span>' + esc(shipText()) + '</span></div>' +
+      '<div class="btns" style="margin-top:10px"><button class="cta g" id="send">' + WA_ICON + ' أرسل على واتساب</button></div>' +
       '<div class="note">الرسالة بتوصل جاهزة: كل صنف وكميته وسعره، والإجمالي تحت</div>';
 
     $$('[data-inc]').forEach(function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-inc'); setQty(id, (state.cart[id] || 0) + 1); }); });
     $$('[data-dec]').forEach(function (b) { b.addEventListener('click', function () { var id = b.getAttribute('data-dec'); setQty(id, (state.cart[id] || 0) - 1); }); });
-    $$('[data-phone]').forEach(function (b) { b.addEventListener('click', function () { state.payPhone = b.getAttribute('data-phone'); store('aqsa.phone', state.payPhone); renderCart(); }); });
     var nt = $('#notes'); if (nt) nt.addEventListener('input', function () { state.notes = nt.value; store('aqsa.notes', nt.value); });
     var cl = $('#clear'); if (cl) cl.addEventListener('click', function () { state.cart = {}; saveCart(); renderCart(); });
     var sd = $('#send');
@@ -296,7 +286,8 @@
       t += '------------------------\n';
       t += 'الإجمالي: ' + fmt(lines2.reduce(function (s, l) { return s + l.item.price * l.qty; }, 0)) + ' ج.م';
       if (state.notes.trim()) t += '\nملاحظات: ' + state.notes.trim();
-      var num = digits(chosen || (phones[0] && phones[0].number) || '');
+      t += '\n' + shipText();
+      var num = waNum();
       if (!num) { toast('مفيش رقم واتساب متسجل'); return; }
       window.open(waLink(num, t), '_blank');
     });
@@ -343,7 +334,7 @@
     state: state, items: items, item: item, uid: uid, esc: esc, fmt: fmt, money: money,
     store: store, toast: toast, isAvailable: isAvailable, categories: categories,
     paintTop: paintTop, paintBadge: paintBadge, saveCart: saveCart, cartCount: cartCount,
-    rerender: function () { route(); }, ICONS: ICONS, catIcon: catIcon, thumb: thumb, prettyPhone: prettyPhone, digits: digits, waLink: waLink
+    rerender: function () { route(); }, ICONS: ICONS, catIcon: catIcon, thumb: thumb, digits: digits, waLink: waLink
   };
   boot();
 })();
