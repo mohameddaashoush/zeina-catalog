@@ -27,7 +27,7 @@
       "cat": "فروع زينة",
       "desc": "",
       "photos": [
-        "photos/pmy26kv3dwk3fs.jpg"
+        "photos/pmy26v04010qiz.jpg"
       ],
       "inStock": true
     },
@@ -94,12 +94,12 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy26kv3d5lhc4.jpg",
-        "photos/pmy26kv3dpjmd3.jpg",
-        "photos/pmy26kv3dg6ype.jpg",
-        "photos/pmy26kv3dhhdzg.jpg",
-        "photos/pmy26kv3do0v52.jpg",
-        "photos/pmy26kv3djmduc.jpg"
+        "photos/pmy26v040365rt.jpg",
+        "photos/pmy26v040hb7tl.jpg",
+        "photos/pmy26v040nsu0p.jpg",
+        "photos/pmy26v0406221q.jpg",
+        "photos/pmy26v040qzc83.jpg",
+        "photos/pmy26v040o0f3j.jpg"
       ],
       "inStock": false
     },
@@ -145,7 +145,10 @@
       "price": 1400,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy26v040a3pgq.jpg",
+        "photos/pmy26v040oe8zu.jpg"
+      ],
       "inStock": false
     },
     {
@@ -209,7 +212,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy26kv3dnzlhb.jpg"
+        "photos/pmy26v040yfgj5.jpg"
       ],
       "inStock": false
     },
@@ -220,7 +223,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy26kv3d9hby0.jpg"
+        "photos/pmy26v040s53i3.jpg"
       ],
       "inStock": false
     },
@@ -375,9 +378,9 @@
       "cat": "ستائر",
       "desc": "",
       "photos": [
-        "photos/pmy26kv3d5xq8g.jpg",
-        "photos/pmy26kv3d0c0ml.jpg",
-        "photos/pmy26kv3d4maxu.jpg"
+        "photos/pmy26v040iilmj.jpg",
+        "photos/pmy26v040ls0v9.jpg",
+        "photos/pmy26v040vnub0.jpg"
       ],
       "inStock": false
     },
@@ -625,5 +628,5 @@
       "inStock": false
     }
   ],
-  "updated": "2026-12-24T23:16:33.000Z"
+  "updated": "2026-12-24T23:24:26.063Z"
 }
