@@ -27,7 +27,7 @@
       "cat": "فروع زينة",
       "desc": "",
       "photos": [
-        "photos/pmy28bz3p8voy1.jpg"
+        "photos/pmy39jlq4lcl2k.jpg"
       ],
       "inStock": true
     },
@@ -94,12 +94,12 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy28bz3pjj97b.jpg",
-        "photos/pmy28bz3po6be8.jpg",
-        "photos/pmy28bz3pdx8j0.jpg",
-        "photos/pmy28bz3p5zgn2.jpg",
-        "photos/pmy28bz3p2ihxq.jpg",
-        "photos/pmy28bz3q9ubnp.jpg"
+        "photos/pmy39jlq443u29.jpg",
+        "photos/pmy39jlq51mdw7.jpg",
+        "photos/pmy39jlq5y7wwb.jpg",
+        "photos/pmy39jlq5ig1a5.jpg",
+        "photos/pmy39jlq5ikxhu.jpg",
+        "photos/pmy39jlq5jwbmd.jpg"
       ],
       "inStock": true
     },
@@ -146,8 +146,8 @@
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
-        "photos/pmy28bz3qi80rz.jpg",
-        "photos/pmy28bz3qe26fc.jpg"
+        "photos/pmy39jlq5rbfel.jpg",
+        "photos/pmy39jlq5n4yfm.jpg"
       ],
       "inStock": true
     },
@@ -212,7 +212,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy28bz3qqv9gl.jpg"
+        "photos/pmy39jlq5dtyth.jpg"
       ],
       "inStock": true
     },
@@ -223,7 +223,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy28bz3qlj0ty.jpg"
+        "photos/pmy39jlq5gkqkc.jpg"
       ],
       "inStock": true
     },
@@ -242,8 +242,12 @@
       "price": 350,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy39jlq55jehi.jpg",
+        "photos/pmy39jlq5uiadl.jpg",
+        "photos/pmy39jlq5f85cl.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0022",
@@ -256,7 +260,7 @@
     },
     {
       "id": "it0023",
-      "name": "رمضان كريم كبير اصفر 386",
+      "name": "رمضان كريم صغير اصفر وكوكتيل",
       "price": 250,
       "cat": "تعليقات إكسسوار",
       "desc": "",
@@ -269,8 +273,12 @@
       "price": 300,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy39jlq5lb889.jpg",
+        "photos/pmy39jlq5dol3k.jpg",
+        "photos/pmy39jlq5u7l05.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0025",
@@ -283,12 +291,16 @@
     },
     {
       "id": "it0026",
-      "name": "قلم عريض ترو لايت 379",
+      "name": "قلم عريض ترو لايت",
       "price": 20,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy39jlq59g1f7.jpg",
+        "photos/pmy39jlq5d9ogc.jpg",
+        "photos/pmy39jlq6gkb6d.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0027",
@@ -297,9 +309,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy28bz3qy4219.jpg",
-        "photos/pmy28bz3q0qpo2.jpg",
-        "photos/pmy28bz3q8ahq9.jpg"
+        "photos/pmy39jlq6ghrln.jpg",
+        "photos/pmy39jlq6evtca.jpg",
+        "photos/pmy39jlq6kl9zy.jpg"
       ],
       "inStock": false
     },
@@ -382,9 +394,9 @@
       "cat": "ستائر",
       "desc": "",
       "photos": [
-        "photos/pmy28bz3qu6tme.jpg",
-        "photos/pmy28bz3qlr0e8.jpg",
-        "photos/pmy28bz3q1durj.jpg"
+        "photos/pmy39jlq6t7h12.jpg",
+        "photos/pmy39jlq6byhd3.jpg",
+        "photos/pmy39jlq67oq37.jpg"
       ],
       "inStock": true
     },
@@ -466,8 +478,11 @@
       "price": 30,
       "cat": "سريا",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy39jlq6m1swr.jpg",
+        "photos/pmy39jlq6wmrki.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0046",
@@ -475,8 +490,12 @@
       "price": 40,
       "cat": "سريا",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy39jlq686p1z.jpg",
+        "photos/pmy39jlq63nupm.jpg",
+        "photos/pmy39jlq6snmhm.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0047",
@@ -632,5 +651,5 @@
       "inStock": true
     }
   ],
-  "updated": "2026-12-25T00:05:37.525Z"
+  "updated": "2026-12-25T17:27:19.227Z"
 }
