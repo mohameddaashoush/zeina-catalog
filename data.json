@@ -27,7 +27,7 @@
       "cat": "فروع زينة",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq4lcl2k.jpg"
+        "photos/pmy39ss9f5e20i.jpg"
       ],
       "inStock": true
     },
@@ -94,12 +94,12 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy39jlq443u29.jpg",
-        "photos/pmy39jlq51mdw7.jpg",
-        "photos/pmy39jlq5y7wwb.jpg",
-        "photos/pmy39jlq5ig1a5.jpg",
-        "photos/pmy39jlq5ikxhu.jpg",
-        "photos/pmy39jlq5jwbmd.jpg"
+        "photos/pmy39ss9f0j3di.jpg",
+        "photos/pmy39ss9fmg3yh.jpg",
+        "photos/pmy39ss9fsqv7h.jpg",
+        "photos/pmy39ss9f8iq68.jpg",
+        "photos/pmy39ss9fi1x8g.jpg",
+        "photos/pmy39ss9fvwrev.jpg"
       ],
       "inStock": true
     },
@@ -146,8 +146,8 @@
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq5rbfel.jpg",
-        "photos/pmy39jlq5n4yfm.jpg"
+        "photos/pmy39ss9flyxml.jpg",
+        "photos/pmy39ss9f9he6y.jpg"
       ],
       "inStock": true
     },
@@ -156,9 +156,11 @@
       "name": "فانوس زيت كلوب كبير SK-41",
       "price": 680,
       "cat": "فانوس زيت",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "فانوس زيت كلوب كبير",
+      "photos": [
+        "photos/pmy39ss9fvtion.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0013",
@@ -212,7 +214,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq5dtyth.jpg"
+        "photos/pmy39ss9fwe8f4.jpg"
       ],
       "inStock": true
     },
@@ -223,7 +225,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq5gkqkc.jpg"
+        "photos/pmy39ss9fsx7yq.jpg"
       ],
       "inStock": true
     },
@@ -243,9 +245,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq55jehi.jpg",
-        "photos/pmy39jlq5uiadl.jpg",
-        "photos/pmy39jlq5f85cl.jpg"
+        "photos/pmy39ss9fsuu4w.jpg",
+        "photos/pmy39ss9fewrsb.jpg",
+        "photos/pmy39ss9gkrb73.jpg"
       ],
       "inStock": true
     },
@@ -274,9 +276,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq5lb889.jpg",
-        "photos/pmy39jlq5dol3k.jpg",
-        "photos/pmy39jlq5u7l05.jpg"
+        "photos/pmy39ss9guap25.jpg",
+        "photos/pmy39ss9gj3pu5.jpg",
+        "photos/pmy39ss9g92qcf.jpg"
       ],
       "inStock": true
     },
@@ -296,9 +298,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq59g1f7.jpg",
-        "photos/pmy39jlq5d9ogc.jpg",
-        "photos/pmy39jlq6gkb6d.jpg"
+        "photos/pmy39ss9gsyqqg.jpg",
+        "photos/pmy39ss9gn1fsc.jpg",
+        "photos/pmy39ss9g1njjc.jpg"
       ],
       "inStock": true
     },
@@ -309,9 +311,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq6ghrln.jpg",
-        "photos/pmy39jlq6evtca.jpg",
-        "photos/pmy39jlq6kl9zy.jpg"
+        "photos/pmy39ss9gj7s51.jpg",
+        "photos/pmy39ss9g40yzf.jpg",
+        "photos/pmy39ss9gnmfn3.jpg"
       ],
       "inStock": false
     },
@@ -394,9 +396,9 @@
       "cat": "ستائر",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq6t7h12.jpg",
-        "photos/pmy39jlq6byhd3.jpg",
-        "photos/pmy39jlq67oq37.jpg"
+        "photos/pmy39ss9g2d5zj.jpg",
+        "photos/pmy39ss9guc4fi.jpg",
+        "photos/pmy39ss9gyya3c.jpg"
       ],
       "inStock": true
     },
@@ -479,8 +481,8 @@
       "cat": "سريا",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq6m1swr.jpg",
-        "photos/pmy39jlq6wmrki.jpg"
+        "photos/pmy39ss9gk3g27.jpg",
+        "photos/pmy39ss9gx2xzm.jpg"
       ],
       "inStock": true
     },
@@ -491,9 +493,9 @@
       "cat": "سريا",
       "desc": "",
       "photos": [
-        "photos/pmy39jlq686p1z.jpg",
-        "photos/pmy39jlq63nupm.jpg",
-        "photos/pmy39jlq6snmhm.jpg"
+        "photos/pmy39ss9gqyt14.jpg",
+        "photos/pmy39ss9gtmrs8.jpg",
+        "photos/pmy39ss9gldchu.jpg"
       ],
       "inStock": true
     },
@@ -531,7 +533,8 @@
       "cat": "فانوس ستاليس",
       "desc": "فانوس ستاليس متعدد الاوان طول 60 سم",
       "photos": [
-        "photos/pmy1ul616y4gjk.jpg"
+        "photos/pmy1ul616y4gjk.jpg",
+        "photos/pmy39ss9gyqn0a.jpg"
       ],
       "inStock": true
     },
@@ -627,12 +630,16 @@
     },
     {
       "id": "it0061",
-      "name": "كوكيتل 50 متر",
+      "name": "شريط ليد  50 متر  ( وورم - كوكيتل )",
       "price": 300,
       "cat": "ليد كوكيتل",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "شريط ليد 50 متر - اصف وورم - كوكتيل",
+      "photos": [
+        "photos/pmy39ss9gyzb4i.jpg",
+        "photos/pmy39ss9gyt003.jpg",
+        "photos/pmy39ss9gbcwou.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0062",
@@ -651,5 +658,5 @@
       "inStock": true
     }
   ],
-  "updated": "2026-12-25T17:27:19.227Z"
+  "updated": "2026-12-25T17:34:27.603Z"
 }
