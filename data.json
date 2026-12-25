@@ -27,7 +27,7 @@
       "cat": "فروع زينة",
       "desc": "",
       "photos": [
-        "photos/pmy3a07yzlcazu.jpg"
+        "photos/pmy3al7wik1p05.jpg"
       ],
       "inStock": true
     },
@@ -85,8 +85,8 @@
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
-        "photos/pmy3a07yz3qqvz.jpg",
-        "photos/pmy3a07yzk4dtt.jpg"
+        "photos/pmy3al7wiqsiga.jpg",
+        "photos/pmy3al7wiaszqd.jpg"
       ],
       "inStock": true
     },
@@ -97,12 +97,12 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy3a07yz8884a.jpg",
-        "photos/pmy3a07yzfx2zj.jpg",
-        "photos/pmy3a07yzx528n.jpg",
-        "photos/pmy3a07yzo10vt.jpg",
-        "photos/pmy3a07yzaip01.jpg",
-        "photos/pmy3a07yzrzp09.jpg"
+        "photos/pmy3al7wijlzbm.jpg",
+        "photos/pmy3al7wig0j6b.jpg",
+        "photos/pmy3al7win194k.jpg",
+        "photos/pmy3al7wi46owm.jpg",
+        "photos/pmy3al7wic9hqu.jpg",
+        "photos/pmy3al7wizswqd.jpg"
       ],
       "inStock": true
     },
@@ -122,9 +122,9 @@
       "cat": "فانوس زيت",
       "desc": "فانوس زيت جامبو متحرك 310-2",
       "photos": [
-        "photos/pmy3a07yz532ut.jpg",
-        "photos/pmy3a07yzrz8a6.jpg",
-        "photos/pmy3a07yzo8llv.jpg"
+        "photos/pmy3al7wi3hh58.jpg",
+        "photos/pmy3al7wie76v0.jpg",
+        "photos/pmy3al7wieiukl.jpg"
       ],
       "inStock": true
     },
@@ -153,8 +153,8 @@
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
-        "photos/pmy3a07yz8xzng.jpg",
-        "photos/pmy3a07yz8qrjx.jpg"
+        "photos/pmy3al7wixxn5v.jpg",
+        "photos/pmy3al7wi2dz40.jpg"
       ],
       "inStock": true
     },
@@ -165,7 +165,7 @@
       "cat": "فانوس زيت",
       "desc": "فانوس زيت كلوب كبير",
       "photos": [
-        "photos/pmy3a07yz0akk9.jpg"
+        "photos/pmy3al7wiemd7n.jpg"
       ],
       "inStock": true
     },
@@ -175,8 +175,12 @@
       "price": 700,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy3al7wi1bfdu.jpg",
+        "photos/pmy3al7wif2dc2.jpg",
+        "photos/pmy3al7wi1psm4.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0014",
@@ -199,11 +203,13 @@
     {
       "id": "it0016",
       "name": "فانوس زيت منارة كبير SK-36",
-      "price": 600,
+      "price": 650,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
-      "inStock": false
+      "photos": [
+        "photos/pmy3al7wj9pz23.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0017",
@@ -221,7 +227,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy3a07yzl5nhz.jpg"
+        "photos/pmy3al7wj9hqxl.jpg"
       ],
       "inStock": true
     },
@@ -232,7 +238,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy3a07yzlnsf8.jpg"
+        "photos/pmy3al7wjd2bs4.jpg"
       ],
       "inStock": true
     },
@@ -252,9 +258,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy3a07yzr07om.jpg",
-        "photos/pmy3a07yz5e324.jpg",
-        "photos/pmy3a07z00tllo.jpg"
+        "photos/pmy3al7wjrzuum.jpg",
+        "photos/pmy3al7wj3huwf.jpg",
+        "photos/pmy3al7wjbxit6.jpg"
       ],
       "inStock": true
     },
@@ -283,9 +289,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy3a07z0rj80k.jpg",
-        "photos/pmy3a07z0rodvy.jpg",
-        "photos/pmy3a07z08mdq3.jpg"
+        "photos/pmy3al7wj90oaa.jpg",
+        "photos/pmy3al7wjomvh5.jpg",
+        "photos/pmy3al7wjzvzmy.jpg"
       ],
       "inStock": true
     },
@@ -305,9 +311,9 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy3a07z0ybqv3.jpg",
-        "photos/pmy3a07z0qjaec.jpg",
-        "photos/pmy3a07z0f4kgw.jpg"
+        "photos/pmy3al7wjf2d0e.jpg",
+        "photos/pmy3al7wjh2p39.jpg",
+        "photos/pmy3al7wjz9roz.jpg"
       ],
       "inStock": true
     },
@@ -318,11 +324,11 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy3a07z0231la.jpg",
-        "photos/pmy3a07z04nuo6.jpg",
-        "photos/pmy3a07z02ywoh.jpg"
+        "photos/pmy3al7wjtbmt9.jpg",
+        "photos/pmy3al7wjj3apr.jpg",
+        "photos/pmy3al7wjncs09.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0028",
@@ -403,9 +409,9 @@
       "cat": "ستائر",
       "desc": "",
       "photos": [
-        "photos/pmy3a07z052pr4.jpg",
-        "photos/pmy3a07z00b7qb.jpg",
-        "photos/pmy3a07z0moq9f.jpg"
+        "photos/pmy3al7wjslze0.jpg",
+        "photos/pmy3al7wj8o2uz.jpg",
+        "photos/pmy3al7wjnpyjk.jpg"
       ],
       "inStock": true
     },
@@ -488,8 +494,8 @@
       "cat": "سريا",
       "desc": "",
       "photos": [
-        "photos/pmy3a07z0gruah.jpg",
-        "photos/pmy3a07z0pdcr9.jpg"
+        "photos/pmy3al7wjfr26y.jpg",
+        "photos/pmy3al7wj5eeed.jpg"
       ],
       "inStock": true
     },
@@ -500,9 +506,9 @@
       "cat": "سريا",
       "desc": "",
       "photos": [
-        "photos/pmy3a07z0eynjf.jpg",
-        "photos/pmy3a07z0p9pi7.jpg",
-        "photos/pmy3a07z0e5l1a.jpg"
+        "photos/pmy3al7wjw4hbg.jpg",
+        "photos/pmy3al7wje9u4j.jpg",
+        "photos/pmy3al7wjd6ath.jpg"
       ],
       "inStock": true
     },
@@ -541,7 +547,7 @@
       "desc": "فانوس ستاليس متعدد الاوان طول 60 سم",
       "photos": [
         "photos/pmy1ul616y4gjk.jpg",
-        "photos/pmy3a07z09t117.jpg"
+        "photos/pmy3al7wjqpl1b.jpg"
       ],
       "inStock": true
     },
@@ -568,9 +574,14 @@
       "name": "بوكس خشبي اثر يبقي",
       "price": 400,
       "cat": "بوكسات وهدايا",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "بوكس خشبي انيق  يحتوي علي ( مصحف + مبخرة + 2 عطر مسك + سوار معدني )",
+      "photos": [
+        "photos/pmy3al7wjdvvvz.jpg",
+        "photos/pmy3al7wj6axq1.jpg",
+        "photos/pmy3al7wjcw37d.jpg",
+        "photos/pmy3al7wjueoee.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0054",
@@ -595,9 +606,13 @@
       "name": "سجادة ومصحف هدية منقوش",
       "price": 280,
       "cat": "بوكسات وهدايا",
-      "desc": "",
-      "photos": [],
-      "inStock": false
+      "desc": "سجادة منقوشة ومصحف و سبحة  هدية",
+      "photos": [
+        "photos/pmy3al7wk9cxk3.jpg",
+        "photos/pmy3al7wkjh3wi.jpg",
+        "photos/pmy3al7wk9i0gw.jpg"
+      ],
+      "inStock": true
     },
     {
       "id": "it0057",
@@ -642,9 +657,9 @@
       "cat": "ليد كوكيتل",
       "desc": "شريط ليد 50 متر - اصف وورم - كوكتيل",
       "photos": [
-        "photos/pmy3a07z0z03uz.jpg",
-        "photos/pmy3a07z0q1yas.jpg",
-        "photos/pmy3a07z00oequ.jpg"
+        "photos/pmy3al7wkuyvxo.jpg",
+        "photos/pmy3al7wk70uws.jpg",
+        "photos/pmy3al7wkhqn3n.jpg"
       ],
       "inStock": true
     },
@@ -665,5 +680,5 @@
       "inStock": true
     }
   ],
-  "updated": "2026-12-25T17:40:14.555Z"
+  "updated": "2026-12-25T17:56:34.242Z"
 }
