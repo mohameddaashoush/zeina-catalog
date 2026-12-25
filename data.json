@@ -27,7 +27,7 @@
       "cat": "فروع زينة",
       "desc": "",
       "photos": [
-        "photos/pmy270i8n2e3qw.jpg"
+        "photos/pmy28bz3p8voy1.jpg"
       ],
       "inStock": true
     },
@@ -94,12 +94,12 @@
       "cat": "فانوس زيت",
       "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
-        "photos/pmy270i8nt7m9l.jpg",
-        "photos/pmy270i8nphaa7.jpg",
-        "photos/pmy270i8nxof1b.jpg",
-        "photos/pmy270i8n6dy4i.jpg",
-        "photos/pmy270i8npq3ke.jpg",
-        "photos/pmy270i8nh16ut.jpg"
+        "photos/pmy28bz3pjj97b.jpg",
+        "photos/pmy28bz3po6be8.jpg",
+        "photos/pmy28bz3pdx8j0.jpg",
+        "photos/pmy28bz3p5zgn2.jpg",
+        "photos/pmy28bz3p2ihxq.jpg",
+        "photos/pmy28bz3q9ubnp.jpg"
       ],
       "inStock": true
     },
@@ -146,8 +146,8 @@
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
-        "photos/pmy270i8n94sct.jpg",
-        "photos/pmy270i8naptuh.jpg"
+        "photos/pmy28bz3qi80rz.jpg",
+        "photos/pmy28bz3qe26fc.jpg"
       ],
       "inStock": true
     },
@@ -212,7 +212,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy270i8n7lpbr.jpg"
+        "photos/pmy28bz3qqv9gl.jpg"
       ],
       "inStock": true
     },
@@ -223,7 +223,7 @@
       "cat": "تعليقات إكسسوار",
       "desc": "",
       "photos": [
-        "photos/pmy270i8noa24a.jpg"
+        "photos/pmy28bz3qlj0ty.jpg"
       ],
       "inStock": true
     },
@@ -296,7 +296,11 @@
       "price": 10,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy28bz3qy4219.jpg",
+        "photos/pmy28bz3q0qpo2.jpg",
+        "photos/pmy28bz3q8ahq9.jpg"
+      ],
       "inStock": false
     },
     {
@@ -378,9 +382,9 @@
       "cat": "ستائر",
       "desc": "",
       "photos": [
-        "photos/pmy270i8owz93f.jpg",
-        "photos/pmy270i8o00kpk.jpg",
-        "photos/pmy270i8o4qsbg.jpg"
+        "photos/pmy28bz3qu6tme.jpg",
+        "photos/pmy28bz3qlr0e8.jpg",
+        "photos/pmy28bz3q1durj.jpg"
       ],
       "inStock": true
     },
@@ -628,5 +632,5 @@
       "inStock": true
     }
   ],
-  "updated": "2026-12-24T23:28:42.839Z"
+  "updated": "2026-12-25T00:05:37.525Z"
 }
