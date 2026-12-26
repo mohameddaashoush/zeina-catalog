@@ -125,12 +125,16 @@
     }
     return out;
   }
-  function cartTotal() { return cartLines().reduce(function (s, l) { return s + Number(l.item.price || 0) * l.qty; }, 0); }
+  function cartTotal() {
+    return cartLines().reduce(function (s, l) {
+      return s + (hasPrice(l.item) ? Number(l.item.price) * l.qty : 0);
+    }, 0);
+  }
+  function cartAskCount() { return cartLines().filter(function (l) { return !hasPrice(l.item); }).length; }
 
   function addToCart(id) {
     var it = item(id); if (!it) return;
     if (!isAvailable(it)) { toast('الصنف ده غير متاح دلوقتي'); return; }
-    if (!hasPrice(it)) { toast('السعر بيتحدد على واتساب — كلّمنا على الرقم'); return; }
     state.cart[id] = (state.cart[id] || 0) + 1;
     saveCart(); toast('اتضاف للسلة · ' + it.name);
     if (location.hash.indexOf('#/cart') === 0) render();
@@ -240,7 +244,7 @@
 
     var pmsg = (hasPrice(it)
       ? (av ? 'أنا عايز أطلب: ' : 'أنا عايز أعرف توفر: ') + it.name + ' (' + fmt(it.price) + ' ج.م)'
-      : 'أنا عايز أعرف سعر وتوفر: ' + it.name) + '\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة');
+      : 'أنا عايز أعرف سعر: ' + it.name) + '\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة');
     var pnum = waNum();
     var phoneBtns = pnum ? '<a class="cta g" target="_blank" rel="noopener" href="' + waLink(pnum, pmsg) + '">' + WA_ICON + ' أرسل على واتساب</a>' : '';
 
@@ -288,7 +292,9 @@
       var it = l.item, av = isAvailable(it);
       return '<div class="citem">' +
         '<a href="#/p/' + encodeURIComponent(it.id) + '">' + thumb(it, 'cth') + '</a>' +
-        '<div class="cinfo"><b>' + nameHtml(it.name) + '</b><span><em>' + fmt(it.price) + ' ج.م</em> للقطعة · الإجمالي ' + fmt(it.price * l.qty) + ' ج.م</span>' + (av ? '' : ' <span style="color:#F0A8A8">· غير متاح</span>') + '</div>' +
+        '<div class="cinfo"><b>' + nameHtml(it.name) + '</b><span>' + (hasPrice(it)
+          ? '<em>' + fmt(it.price) + ' ج.م</em> للقطعة · الإجمالي ' + fmt(it.price * l.qty) + ' ج.م'
+          : '<em>السعر عند الطلب</em>') + '</span>' + (av ? '' : ' <span style="color:#F0A8A8">· غير متاح</span>') + '</div>' +
         '<div class="qty"><button class="qb" data-dec="' + esc(it.id) + '" aria-label="أقل">−</button><span class="qn">' + l.qty + '</span><button class="qb" data-inc="' + esc(it.id) + '" aria-label="أكتر">+</button></div>' +
         '</div>';
     }).join('');
@@ -301,6 +307,7 @@
       '<div class="csum">' +
       '<div class="srow"><span>عدد القطع</span><span>' + count + ' قطعة</span></div>' +
       '<div class="srow"><span>المجموع الفرعي</span><span>' + fmt(total) + ' ج.م</span></div>' +
+      (cartAskCount() ? '<div class="srow"><span>أصناف بالسعر عند الطلب</span><span>' + cartAskCount() + '</span></div>' : '') +
       '<div class="srow tot"><span>الإجمالي</span><b>' + fmt(total) + ' ج.م</b></div>' +
       '</div>' +
       '<div class="btns" style="margin-top:10px"><button class="cta g" id="send">' + WA_ICON + ' أرسل على واتساب</button></div>' +
@@ -318,10 +325,14 @@
       t += '------------------------\n';
       lines2.forEach(function (l, i) {
         t += (i + 1) + ') ' + nameText(l.item.name) + '\n';
-        t += '    ' + l.qty + ' × ' + fmt(l.item.price) + ' = ' + fmt(l.item.price * l.qty) + ' ج.م\n';
+        t += hasPrice(l.item)
+          ? '    ' + l.qty + ' × ' + fmt(l.item.price) + ' = ' + fmt(l.item.price * l.qty) + ' ج.م\n'
+          : '    ' + l.qty + ' × السعر عند الطلب\n';
       });
       t += '------------------------\n';
-      t += 'الإجمالي: ' + fmt(lines2.reduce(function (s, l) { return s + l.item.price * l.qty; }, 0)) + ' ج.م';
+      t += 'الإجمالي: ' + fmt(lines2.reduce(function (s, l) { return s + (hasPrice(l.item) ? l.item.price * l.qty : 0); }, 0)) + ' ج.م';
+      var ask = lines2.filter(function (l) { return !hasPrice(l.item); }).length;
+      if (ask) t += '\n(وفي ' + ask + ' صنف سعره عند الطلب)';
       if (state.notes.trim()) t += '\nملاحظات: ' + state.notes.trim();
       var num = waNum();
       if (!num) { toast('مفيش رقم واتساب متسجل'); return; }
