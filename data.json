@@ -21,6 +21,17 @@
   ],
   "items": [
     {
+      "id": "imy26bjv4mdr",
+      "name": "فرع زينة قماش خيامية 5 متر",
+      "price": 15,
+      "cat": "فروع زينة",
+      "desc": "",
+      "photos": [
+        "photos/pmy3bkf9cbufb5.jpg"
+      ],
+      "inStock": true
+    },
+    {
       "id": "it0001",
       "name": "تلفزيون زيت 310-1B",
       "price": 1300,
@@ -77,14 +88,14 @@
         "photos/pmy3bkf9ch93ii.jpg",
         "photos/pmy3bkf9cy2jvk.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0006",
       "name": "فانوس زيت 310-8",
-      "price": 1400,
+      "price": 1450,
       "cat": "فانوس زيت",
-      "desc": "",
+      "desc": "فانوس رمضاني بزيت وجليتر مع إضاءة وصوت USB\nيعمل بـ USB, إضاءة وصوت, تصميم تراثي, شخصيات داخلية, هلال مضيء\nأبعاد المنتج\t25الطول x 25العرض x 30الارتفاع سم",
       "photos": [
         "photos/pmy3bkf9dch3je.jpg",
         "photos/pmy3bkf9dr3vj4.jpg",
@@ -93,7 +104,7 @@
         "photos/pmy3bkf9dlk830.jpg",
         "photos/pmy3bkf9dxzv0w.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0007",
@@ -109,13 +120,13 @@
       "name": "فانوس زيت جامبو متحرك 310-2",
       "price": 850,
       "cat": "فانوس زيت",
-      "desc": "",
+      "desc": "فانوس زيت جامبو متحرك 310-2",
       "photos": [
         "photos/pmy3bkf9ddg67s.jpg",
         "photos/pmy3bkf9d8x893.jpg",
         "photos/pmy3bkf9djwpso.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0009",
@@ -145,18 +156,18 @@
         "photos/pmy3bkf9dkjwm3.jpg",
         "photos/pmy3bkf9duyu5j.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0012",
       "name": "فانوس زيت كلوب كبير SK-41",
       "price": 680,
       "cat": "فانوس زيت",
-      "desc": "",
+      "desc": "فانوس زيت كلوب كبير",
       "photos": [
         "photos/pmy3bkf9doysci.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0013",
@@ -169,7 +180,7 @@
         "photos/pmy3bkf9dwdwwu.jpg",
         "photos/pmy3bkf9d2rd4r.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0014",
@@ -192,13 +203,13 @@
     {
       "id": "it0016",
       "name": "فانوس زيت منارة كبير SK-36",
-      "price": 600,
+      "price": 650,
       "cat": "فانوس زيت",
       "desc": "",
       "photos": [
         "photos/pmy3bkf9d3k4eo.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0017",
@@ -218,7 +229,7 @@
       "photos": [
         "photos/pmy3bkf9dm6m1o.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0019",
@@ -229,7 +240,7 @@
       "photos": [
         "photos/pmy3bkf9dj2wzq.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0020",
@@ -251,7 +262,7 @@
         "photos/pmy3bkf9doitke.jpg",
         "photos/pmy3bkf9dc1nsn.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0022",
@@ -264,7 +275,7 @@
     },
     {
       "id": "it0023",
-      "name": "رمضان كريم كبير اصفر 386",
+      "name": "رمضان كريم صغير اصفر وكوكتيل",
       "price": 250,
       "cat": "تعليقات إكسسوار",
       "desc": "",
@@ -282,7 +293,7 @@
         "photos/pmy3bkf9dtp7uv.jpg",
         "photos/pmy3bkf9df1639.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0025",
@@ -295,7 +306,7 @@
     },
     {
       "id": "it0026",
-      "name": "قلم عريض ترو لايت 379",
+      "name": "قلم عريض ترو لايت",
       "price": 20,
       "cat": "تعليقات إكسسوار",
       "desc": "",
@@ -304,7 +315,7 @@
         "photos/pmy3bkf9d59av1.jpg",
         "photos/pmy3bkf9dldvtn.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0027",
@@ -317,7 +328,7 @@
         "photos/pmy3bkf9emum6s.jpg",
         "photos/pmy3bkf9e1ff3a.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0028",
@@ -402,7 +413,7 @@
         "photos/pmy3bkf9euin1c.jpg",
         "photos/pmy3bkf9etjdwa.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0037",
@@ -486,7 +497,7 @@
         "photos/pmy3bkf9e35i7u.jpg",
         "photos/pmy3bkf9erjfpx.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0046",
@@ -499,7 +510,7 @@
         "photos/pmy3bkf9e5dj2q.jpg",
         "photos/pmy3bkf9ejpvcx.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0047",
@@ -520,7 +531,7 @@
         "photos/pmy3bkf9eba3yf.jpg",
         "photos/pmy3bkf9e94toy.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0049",
@@ -553,7 +564,7 @@
         "photos/pmy3bkf9ejth5h.jpg",
         "photos/pmy3bkf9eyigqb.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0052",
@@ -569,14 +580,14 @@
       "name": "بوكس خشبي اثر يبقي",
       "price": 400,
       "cat": "بوكسات وهدايا",
-      "desc": "",
+      "desc": "بوكس خشبي انيق  يحتوي علي ( مصحف + مبخرة + 2 عطر مسك + سوار معدني )",
       "photos": [
         "photos/pmy3bkf9egd244.jpg",
         "photos/pmy3bkf9ekcvxd.jpg",
         "photos/pmy3bkf9egycqs.jpg",
         "photos/pmy3bkf9eaxryv.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0054",
@@ -601,13 +612,13 @@
       "name": "سجادة ومصحف هدية منقوش",
       "price": 280,
       "cat": "بوكسات وهدايا",
-      "desc": "",
+      "desc": "سجادة منقوشة ومصحف و سبحة  هدية",
       "photos": [
         "photos/pmy3bkf9exr3mb.jpg",
         "photos/pmy3bkf9e9asoo.jpg",
         "photos/pmy3bkf9ez3fq8.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0057",
@@ -651,16 +662,16 @@
     },
     {
       "id": "it0061",
-      "name": "كوكيتل 50 متر",
+      "name": "شريط ليد  50 متر  ( وورم - كوكيتل )",
       "price": 300,
       "cat": "ليد كوكيتل",
-      "desc": "",
+      "desc": "شريط ليد 50 متر - اصف وورم - كوكتيل",
       "photos": [
         "photos/pmy3bkf9e9v61m.jpg",
         "photos/pmy3bkf9fhuptk.jpg",
         "photos/pmy3bkf9fy6sj4.jpg"
       ],
-      "inStock": false
+      "inStock": true
     },
     {
       "id": "it0062",
@@ -679,5 +690,5 @@
       "inStock": true
     }
   ],
-  "updated": "2026-12-26T14:03:49.126Z"
+  "updated": "2026-12-26T14:09:41.562Z"
 }
