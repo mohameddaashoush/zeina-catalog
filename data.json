@@ -4,8 +4,8 @@
     "tagline": "زينة رمضان · جملة وقطاعي",
     "currency": "ج.م",
     "phoneNote": "الطلب على واتساب",
-    "whatsapp": "201007577745",
-    "phoneDisplay": "01007577745",
+    "whatsapp": "201556655803",
+    "phoneDisplay": "01556655803",
     "delivery": "التوصيل حاليًا داخل المنصورة وطلخا فقط"
   },
   "categories": [
@@ -73,7 +73,10 @@
       "price": 650,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9ch93ii.jpg",
+        "photos/pmy3bkf9cy2jvk.jpg"
+      ],
       "inStock": false
     },
     {
@@ -82,7 +85,14 @@
       "price": 1400,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dch3je.jpg",
+        "photos/pmy3bkf9dr3vj4.jpg",
+        "photos/pmy3bkf9d7hdhy.jpg",
+        "photos/pmy3bkf9dsori6.jpg",
+        "photos/pmy3bkf9dlk830.jpg",
+        "photos/pmy3bkf9dxzv0w.jpg"
+      ],
       "inStock": false
     },
     {
@@ -100,7 +110,11 @@
       "price": 850,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9ddg67s.jpg",
+        "photos/pmy3bkf9d8x893.jpg",
+        "photos/pmy3bkf9djwpso.jpg"
+      ],
       "inStock": false
     },
     {
@@ -127,7 +141,10 @@
       "price": 1400,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dkjwm3.jpg",
+        "photos/pmy3bkf9duyu5j.jpg"
+      ],
       "inStock": false
     },
     {
@@ -136,7 +153,9 @@
       "price": 680,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9doysci.jpg"
+      ],
       "inStock": false
     },
     {
@@ -145,7 +164,11 @@
       "price": 700,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dkoh79.jpg",
+        "photos/pmy3bkf9dwdwwu.jpg",
+        "photos/pmy3bkf9d2rd4r.jpg"
+      ],
       "inStock": false
     },
     {
@@ -172,7 +195,9 @@
       "price": 600,
       "cat": "فانوس زيت",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9d3k4eo.jpg"
+      ],
       "inStock": false
     },
     {
@@ -190,7 +215,9 @@
       "price": 45,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dm6m1o.jpg"
+      ],
       "inStock": false
     },
     {
@@ -199,7 +226,9 @@
       "price": 35,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dj2wzq.jpg"
+      ],
       "inStock": false
     },
     {
@@ -217,7 +246,11 @@
       "price": 350,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dbjfwv.jpg",
+        "photos/pmy3bkf9doitke.jpg",
+        "photos/pmy3bkf9dc1nsn.jpg"
+      ],
       "inStock": false
     },
     {
@@ -244,7 +277,11 @@
       "price": 300,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dwor9s.jpg",
+        "photos/pmy3bkf9dtp7uv.jpg",
+        "photos/pmy3bkf9df1639.jpg"
+      ],
       "inStock": false
     },
     {
@@ -262,7 +299,11 @@
       "price": 20,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9df3k6f.jpg",
+        "photos/pmy3bkf9d59av1.jpg",
+        "photos/pmy3bkf9dldvtn.jpg"
+      ],
       "inStock": false
     },
     {
@@ -271,7 +312,11 @@
       "price": 10,
       "cat": "تعليقات إكسسوار",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9dqeggr.jpg",
+        "photos/pmy3bkf9emum6s.jpg",
+        "photos/pmy3bkf9e1ff3a.jpg"
+      ],
       "inStock": false
     },
     {
@@ -352,7 +397,11 @@
       "price": 200,
       "cat": "ستائر",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9e6owfd.jpg",
+        "photos/pmy3bkf9euin1c.jpg",
+        "photos/pmy3bkf9etjdwa.jpg"
+      ],
       "inStock": false
     },
     {
@@ -433,7 +482,10 @@
       "price": 30,
       "cat": "سريا",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9e35i7u.jpg",
+        "photos/pmy3bkf9erjfpx.jpg"
+      ],
       "inStock": false
     },
     {
@@ -442,7 +494,11 @@
       "price": 40,
       "cat": "سريا",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9ejljqw.jpg",
+        "photos/pmy3bkf9e5dj2q.jpg",
+        "photos/pmy3bkf9ejpvcx.jpg"
+      ],
       "inStock": false
     },
     {
@@ -460,7 +516,10 @@
       "price": 500,
       "cat": "فانوس ستاليس",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9eba3yf.jpg",
+        "photos/pmy3bkf9e94toy.jpg"
+      ],
       "inStock": false
     },
     {
@@ -489,7 +548,11 @@
       "price": 1050,
       "cat": "فانوس ستاليس",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9e6cs2q.jpg",
+        "photos/pmy3bkf9ejth5h.jpg",
+        "photos/pmy3bkf9eyigqb.jpg"
+      ],
       "inStock": false
     },
     {
@@ -507,7 +570,12 @@
       "price": 400,
       "cat": "بوكسات وهدايا",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9egd244.jpg",
+        "photos/pmy3bkf9ekcvxd.jpg",
+        "photos/pmy3bkf9egycqs.jpg",
+        "photos/pmy3bkf9eaxryv.jpg"
+      ],
       "inStock": false
     },
     {
@@ -534,7 +602,11 @@
       "price": 280,
       "cat": "بوكسات وهدايا",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9exr3mb.jpg",
+        "photos/pmy3bkf9e9asoo.jpg",
+        "photos/pmy3bkf9ez3fq8.jpg"
+      ],
       "inStock": false
     },
     {
@@ -583,7 +655,11 @@
       "price": 300,
       "cat": "ليد كوكيتل",
       "desc": "",
-      "photos": [],
+      "photos": [
+        "photos/pmy3bkf9e9v61m.jpg",
+        "photos/pmy3bkf9fhuptk.jpg",
+        "photos/pmy3bkf9fy6sj4.jpg"
+      ],
       "inStock": false
     },
     {
@@ -603,5 +679,5 @@
       "inStock": true
     }
   ],
-  "updated": "2026-12-26T13:52:09.211Z"
+  "updated": "2026-12-26T14:03:49.126Z"
 }
