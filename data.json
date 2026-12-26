@@ -16,7 +16,8 @@
     "فانوس ستاليس",
     "بوكسات وهدايا",
     "اخري",
-    "ليد كوكيتل"
+    "ليد كوكيتل",
+    "فوانيس متنوعة"
   ],
   "items": [
     {
@@ -687,7 +688,178 @@
         "photos/pmy4haqyn8zbg9.jpg"
       ],
       "inStock": true
+    },
+    {
+      "id": "i9s0grr6ktxc",
+      "name": "دستة ميدالة فانوس خشب مضيء",
+      "price": 120.0,
+      "cat": "تعليقات إكسسوار",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "iu07msf32rie",
+      "name": "دستة ميدالة فانوس خشب مربع",
+      "price": 35.0,
+      "cat": "تعليقات إكسسوار",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "ic9h68u1tm7p",
+      "name": "فانوس خشب شخصيات و صوت",
+      "price": 70.0,
+      "cat": "فوانيس متنوعة",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "itwspu0ko0bg",
+      "name": "هلال وفانوس خشب",
+      "price": 120.0,
+      "cat": "فوانيس متنوعة",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "izou4n8idub0",
+      "name": "مخدة فايبر شخصيات برجلين",
+      "price": 125.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "is9u5xsur7tw",
+      "name": "مخده فايبر مطبوع ليزر",
+      "price": 90.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "isni1tlummu5",
+      "name": "لمبة ديسكو",
+      "price": 30.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "id8wy5jb3w5u",
+      "name": "طبلة بلاستيك",
+      "price": 30.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "iy7o39q44f85",
+      "name": "فانوس أكلريك كبير",
+      "price": 290.0,
+      "cat": "فوانيس متنوعة",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "iplz50spik1w",
+      "name": "مفرش ترابيزة سوليفان",
+      "price": 30.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "ir3gs0i95i2u",
+      "name": "اشكال فوم",
+      "price": null,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "itse9es4v9ss",
+      "name": "مفرش مفرغ",
+      "price": null,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "i7x779puo3q6",
+      "name": "مغناطيس جولد",
+      "price": 20.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "iny2ycrn4j2z",
+      "name": "ميدالية صور",
+      "price": 20.0,
+      "cat": "تعليقات إكسسوار",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "i52enp5ww9rh",
+      "name": "كارت مغناطيس جامبو",
+      "price": 50.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "i7lfghanv9so",
+      "name": "طاره 1x3",
+      "price": 80.0,
+      "cat": "اخري",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "i7p9k1lz76ye",
+      "name": "هلال ونجمة خشبي كبير",
+      "price": null,
+      "cat": "تعليقات إكسسوار",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "ivh4r2vut4tw",
+      "name": "مغناطيس سلسة",
+      "price": 20.0,
+      "cat": "تعليقات إكسسوار",
+      "desc": "",
+      "photos": [],
+      "inStock": true
+    },
+    {
+      "id": "is780neu9qav",
+      "name": "كارت معوزات",
+      "price": 25.0,
+      "cat": "تعليقات إكسسوار",
+      "desc": "",
+      "photos": [],
+      "inStock": true
     }
   ],
-  "updated": "2026-12-26T14:09:41.562Z"
+  "updated": "2026-12-26T16:28:25.399Z"
 }

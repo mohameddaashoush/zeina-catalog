@@ -70,6 +70,11 @@
     return Number.isInteger(x) ? x.toLocaleString('en-US') : x.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
   function money(n) { return fmt(n) + ' <i>ج.م</i>'; }
+  /* صنف لسه مالوش سعر: بيظهر «اطلب السعر» بدل الرقم، وما ينفعش يتحط في السلة. */
+  function hasPrice(it) {
+    return !!it && it.price !== null && it.price !== undefined && it.price !== '' && Number(it.price) > 0;
+  }
+  function priceHtml(it) { return hasPrice(it) ? money(it.price) : 'اطلب السعر'; }
   function uid() { return 'i' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
   function store(k, v) {
     try {
@@ -125,6 +130,7 @@
   function addToCart(id) {
     var it = item(id); if (!it) return;
     if (!isAvailable(it)) { toast('الصنف ده غير متاح دلوقتي'); return; }
+    if (!hasPrice(it)) { toast('السعر بيتحدد على واتساب — كلّمنا على الرقم'); return; }
     state.cart[id] = (state.cart[id] || 0) + 1;
     saveCart(); toast('اتضاف للسلة · ' + it.name);
     if (location.hash.indexOf('#/cart') === 0) render();
@@ -181,8 +187,10 @@
         (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') +
         (av ? '' : '<div class="off"><span>غير متاح</span></div>') +
         '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + nameHtml(i.name) + '</a>' +
-        '<div class="crow"><span class="price">' + money(i.price) + '</span><span class="unit">/ قطعة</span></div>' +
-        '<button class="add" data-add="' + esc(i.id) + '"' + (av ? '' : ' disabled') + '>+ أضف للسلة</button>' +
+        '<div class="crow">' + (hasPrice(i)
+          ? '<span class="price">' + money(i.price) + '</span><span class="unit">/ قطعة</span>'
+          : '<span class="price">اطلب السعر</span>') + '</div>' +
+        '<button class="add" data-add="' + esc(i.id) + '"' + ((av && hasPrice(i)) ? '' : ' disabled') + '>' + (hasPrice(i) ? '+ أضف للسلة' : 'اطلب السعر') + '</button>' +
         '</article>';
     }).join('');
     $('#app').innerHTML =
@@ -227,10 +235,12 @@
       return '<article class="card"><a href="#/p/' + encodeURIComponent(i.id) + '">' + thumb(i, 'thumb') + '</a>' +
         (i.cat ? '<span class="tag">' + esc(i.cat) + '</span>' : '') + (a ? '' : '<div class="off"><span>غير متاح</span></div>') +
         '<a class="cname" href="#/p/' + encodeURIComponent(i.id) + '">' + nameHtml(i.name) + '</a>' +
-        '<div class="crow"><span class="price">' + money(i.price) + '</span></div></article>';
+        '<div class="crow"><span class="price">' + priceHtml(i) + '</span></div></article>';
     }).join('') + '</div>' : '';
 
-    var pmsg = (av ? 'أنا عايز أطلب: ' : 'أنا عايز أعرف توفر: ') + it.name + ' (' + fmt(it.price) + ' ج.م)\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة');
+    var pmsg = (hasPrice(it)
+      ? (av ? 'أنا عايز أطلب: ' : 'أنا عايز أعرف توفر: ') + it.name + ' (' + fmt(it.price) + ' ج.م)'
+      : 'أنا عايز أعرف سعر وتوفر: ' + it.name) + '\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة');
     var pnum = waNum();
     var phoneBtns = pnum ? '<a class="cta g" target="_blank" rel="noopener" href="' + waLink(pnum, pmsg) + '">' + WA_ICON + ' أرسل على واتساب</a>' : '';
 
@@ -244,16 +254,17 @@
         '<button class="gnav l" data-goto="' + ((idx - 1 + photos.length) % photos.length) + '" aria-label="السابق"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="' + GL + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>' : '') +
       '</div>' + thumbs +
       '<h2 class="ptitle">' + nameHtml(it.name) + '</h2>' +
-      '<div class="prow"><span class="big">' + money(it.price) + '</span>' +
+      '<div class="prow"><span class="big">' + priceHtml(it) + '</span>' +
       (av ? '<span class="stock"><b></b>متاح</span>' : '<span class="stock out"><b></b>غير متاح</span>') + '</div>' +
       '<div class="meta">' + (it.cat ? '<span>' + esc(it.cat) + '</span>' : '') + (it.meta || []).map(function (m) { return '<span>' + esc(m) + '</span>'; }).join('') + '</div>' +
       (it.desc ? '<div class="desc">' + esc(it.desc) + '</div>' : '') +
       '<div class="hr"></div>' +
       '<div class="btns">' +
-      (av ? '<button class="cta gold" data-add="' + esc(it.id) + '">' + CART_ICON + ' أضف للسلة</button>' : '') +
+      (av && hasPrice(it) ? '<button class="cta gold" data-add="' + esc(it.id) + '">' + CART_ICON + ' أضف للسلة</button>' : '') +
       phoneBtns +
       '</div>' +
-      '<div class="note">' + (av ? 'تقدر تجمع كذا صنف في السلة وتبعتهم في رسالة واحدة' : 'الصنف ده خلص — كلّمنا على واتساب ونقولك إمتى يوصل') + '</div>' +
+      '<div class="note">' + (!hasPrice(it) ? 'السعر بيتحدد على واتساب — كلّمنا ونقولك السعر والتوفر'
+        : (av ? 'تقدر تجمع كذا صنف في السلة وتبعتهم في رسالة واحدة' : 'الصنف ده خلص — كلّمنا على واتساب ونقولك إمتى يوصل')) + '</div>' +
       sim;
 
     $$('[data-photo]').forEach(function (b) {
