@@ -151,7 +151,7 @@
     var d = state.data || { store: { name: 'الأقصى لتجارة الزينة', tagline: '' } };
     var s = d.store || {};
     var num = waNum();
-    var shown = s.phoneDisplay || '010075777745';
+    var shown = s.phoneDisplay || '01556655803';
     var numLink = num ? '<a class="hnum" href="' + waLink(num) + '" target="_blank" rel="noopener" aria-label="واتساب ' + esc(shown) + '">' + WA_MINI + esc(shown) + '</a>' : '';
     $('#topbar').innerHTML =
       '<div class="lcol"><a class="logo" href="#/" aria-label="الرئيسية">' + logoImg('logoimg') + '</a>' + numLink + '</div>' +
