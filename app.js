@@ -4,9 +4,6 @@
 
   /* ---------- أيقونات خطية (بديل الصور) ---------- */
   var G = '#B78A22', GL = '#8C6A16';
-  var SHIP = 'التوصيل حاليًا داخل المنصورة وطلخا فقط';
-  var PIN_ICON = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>';
-  function shipText() { var st = (state.data && state.data.store) || {}; return st.delivery || SHIP; }
   function waNum() { var st = (state.data && state.data.store) || {}; return digits(st.whatsapp || ''); }
   var ICONS = {
     curtain: '<g stroke="' + G + '" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 17h44v25c-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0-3.7 5-7.4 5-11 0z" fill="rgba(217,178,76,.12)"/><path d="M6 17h52"/><circle cx="6" cy="17" r="2.4" fill="' + GL + '" stroke="none"/><circle cx="58" cy="17" r="2.4" fill="' + GL + '" stroke="none"/><path d="M21 19v22" stroke-opacity=".45"/><path d="M32 19v22" stroke-opacity=".45"/><path d="M43 19v22" stroke-opacity=".45"/></g>',
@@ -194,7 +191,6 @@
       (state.filter.q ? '<button id="qclear" aria-label="مسح"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#A08A66" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' : '') +
       '</div>' +
       '<div class="chips">' + chips + '</div>' +
-      '<div class="ship">' + PIN_ICON + '<span>' + esc(shipText()) + '</span></div>' +
       '<div class="sec"><h2>' + (q || cat !== 'الكل' ? 'نتيجة البحث' : 'الأصناف') + '</h2><span>' + shown.length + ' صنف · الأسعار بالجنيه</span></div>' +
       (shown.length ? '<div class="grid">' + cards + '</div>'
         : '<div class="empty"><b>مفيش صنف بالاسم ده</b>جرّب كلمة تانية أو اختار قسم مختلف</div>');
@@ -234,7 +230,7 @@
         '<div class="crow"><span class="price">' + money(i.price) + '</span></div></article>';
     }).join('') + '</div>' : '';
 
-    var pmsg = (av ? 'أنا عايز أطلب: ' : 'أنا عايز أعرف توفر: ') + it.name + ' (' + fmt(it.price) + ' ج.م)\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة') + '\n' + shipText();
+    var pmsg = (av ? 'أنا عايز أطلب: ' : 'أنا عايز أعرف توفر: ') + it.name + ' (' + fmt(it.price) + ' ج.م)\nمن كتالوج ' + ((state.data.store && state.data.store.name) || 'الأقصى لتجارة الزينة');
     var pnum = waNum();
     var phoneBtns = pnum ? '<a class="cta g" target="_blank" rel="noopener" href="' + waLink(pnum, pmsg) + '">' + WA_ICON + ' أرسل على واتساب</a>' : '';
 
@@ -296,7 +292,6 @@
       '<div class="srow"><span>المجموع الفرعي</span><span>' + fmt(total) + ' ج.م</span></div>' +
       '<div class="srow tot"><span>الإجمالي</span><b>' + fmt(total) + ' ج.م</b></div>' +
       '</div>' +
-      '<div class="ship" style="margin:14px 0 0">' + PIN_ICON + '<span>' + esc(shipText()) + '</span></div>' +
       '<div class="btns" style="margin-top:10px"><button class="cta g" id="send">' + WA_ICON + ' أرسل على واتساب</button></div>' +
       '<div class="note">الرسالة بتوصل جاهزة: كل صنف وكميته وسعره، والإجمالي تحت</div>';
 
@@ -317,7 +312,6 @@
       t += '------------------------\n';
       t += 'الإجمالي: ' + fmt(lines2.reduce(function (s, l) { return s + l.item.price * l.qty; }, 0)) + ' ج.م';
       if (state.notes.trim()) t += '\nملاحظات: ' + state.notes.trim();
-      t += '\n' + shipText();
       var num = waNum();
       if (!num) { toast('مفيش رقم واتساب متسجل'); return; }
       window.open(waLink(num, t), '_blank');
